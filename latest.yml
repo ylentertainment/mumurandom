@@ -1,0 +1,8 @@
+version: 0.0.1-beta
+files:
+  - url: MumuRandom-Windows-0.0.1-beta-Setup.exe
+    sha512: pLGypkRWg+/OqSo3SCANBDxjPe+vWaz0N535XMmKInZG+D80Rtf/1WbBKsio0ofwan+8eTp2J2k10WUpyaIEkA==
+    size: 95192892
+path: MumuRandom-Windows-0.0.1-beta-Setup.exe
+sha512: pLGypkRWg+/OqSo3SCANBDxjPe+vWaz0N535XMmKInZG+D80Rtf/1WbBKsio0ofwan+8eTp2J2k10WUpyaIEkA==
+releaseDate: '2026-04-24T09:53:08.765Z'
